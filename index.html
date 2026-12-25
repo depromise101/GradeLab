@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="A simple academic grade and examination target calculator."><title>GradeLab Lite | Grade & Exam Target Calculator</title><link rel="stylesheet" href="lite.css"></head>
+<body>
+<header><div class="header-inner"><a class="brand" href="/"><span class="logo" aria-hidden="true"><i></i><i></i><i></i></span><span>GradeLab <em>Lite</em></span></a><a class="advanced" href="analytics.html">Advanced analytics</a></div></header>
+<main>
+<div class="intro"><h1>Plan your next grade.</h1><p>Enter your assessment marks, estimate your exam score, and see exactly what you need to reach your goal.</p></div>
+<div class="grid">
+<section class="card form-card" aria-label="Your course and scores">
+<div class="card-head"><h2>Your course</h2><button class="link-btn" id="reset">Reset</button></div>
+<div class="field"><label for="course">Course name or code</label><input type="text" id="course" value="Introduction to Statistics" maxlength="80" placeholder="e.g. STA 101"></div>
+<div class="field"><label for="scheme">Grading structure</label><select id="scheme"><option value="30" selected>30 CA + 70 exam</option><option value="40">40 CA + 60 exam</option><option value="20">20 CA + 80 exam</option><option value="50">50 CA + 50 exam</option><option value="custom">Custom split</option></select><p class="helper">Choose your course's official split first. Changing the split rescales entered marks.</p></div>
+<div class="field" id="customField" hidden><label for="custom">Maximum assessment marks (out of 100)</label><input type="number" id="custom" min="0" max="99" step="1" value="30"></div>
+<div class="line"></div>
+<div id="controls"></div>
+<div class="form-note">Use your actual continuous assessment (CA) marks, and enter an exam mark you think you can achieve.</div>
+</section>
+<section class="card result-card" aria-label="Your grade estimate" aria-live="polite">
+<div class="card-head"><div><h2>Your grade outlook</h2><p id="courseLabel">Introduction to Statistics</p></div><span class="live"><b></b> Live estimate</span></div>
+<div class="hero-result">
+<div class="gauge" id="gauge"><div class="gauge-inner"><span>Expected final score</span><div class="grade"><strong id="total">65</strong><span>%</span></div><span class="status" id="status">Below target</span></div></div>
+<div class="split"><div><span>Assessment</span><b id="caSummary">22/30</b></div><div><span>Expected exam</span><b id="examSummary">43/70</b></div></div>
+</div>
+<div class="goal">
+<div class="goal-top"><div><span>Exam marks needed</span><strong id="needed">48<span>/70</span></strong></div><div class="goal-gap"><span>Gap to target</span><strong id="gap">5 pts</strong></div></div>
+<div class="track-wrap"><div class="track"><div id="trackCA"></div><div id="trackExam"></div><i id="marker"></i></div><div class="track-labels"><span>0%</span><span id="targetLabel">Target 70%</span><span>100%</span></div></div>
+<div class="legend"><span><i></i> Assessment marks</span><span><i></i> Expected exam marks</span></div>
+</div>
+<div class="guidance" id="guidance"></div>
+</section>
+</div>
+<div class="bottom"><div><b>How it works</b><p>Expected grade = assessment marks + expected exam marks. Required exam marks = target grade − assessment marks (minimum zero).</p></div><p>This is a scenario calculator, not a trained prediction model. Confirm your course’s actual grading structure; exam results may differ from the estimate.</p></div>
+<footer>GradeLab Lite · Academic planning for IAUE and other universities</footer>
+</main>
+<script src="lite.js"></script>
+</body>
+</html>
