@@ -3,8 +3,12 @@
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="A simple academic grade and examination target calculator."><title>GradeLab Lite | Grade & Exam Target Calculator</title><link rel="stylesheet" href="lite.css"></head>
 <body>
 <header><div class="header-inner"><a class="brand" href="/">
+    <span style="position:relative; display:inline-block; width:clamp(130px, 28vw, 190px); line-height:0;">
     <img src="gradelab-logo.png" alt="GradeLab"
-         style="width:clamp(130px, 28vw, 190px); height:auto; display:block;">
+         style="width:100%; height:auto; display:block; filter:hue-rotate(25deg) brightness(1.4);">
+    <img src="gradelab-logo.png" alt="" aria-hidden="true"
+         style="position:absolute; inset:0; width:100%; height:auto; filter:brightness(0) invert(1); clip-path:inset(0 0 0 26%);">
+</span>
 </a><a class="advanced" href="#" onclick="event.preventDefault(); alert('Coming soon!');">Advanced analytics</a></div></header>
 <main>
 <div class="intro"><h1>Plan your next grade.</h1><p>Enter your assessment marks, estimate your exam score, and see exactly what you need to reach your goal.</p></div>
